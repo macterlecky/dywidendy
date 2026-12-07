@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-30T16:45:19Z",
+    "generated_at": "2026-12-07T16:49:08Z",
     "source": "Yahoo Finance (yfinance)",
     "horizon_days": 180,
     "checked": 20
@@ -14,8 +14,8 @@
       "ex_date": "2026-11-30",
       "pay_date": "2026-12-09",
       "amount": 0.12,
-      "amount_source": "ostatnia wypłata",
-      "yield_pct": 16.37,
+      "amount_source": "ogłoszona",
+      "yield_pct": 18.71,
       "estimated": false
     },
     {
@@ -26,8 +26,8 @@
       "ex_date": "2026-11-30",
       "pay_date": "2026-12-15",
       "amount": 0.31,
-      "amount_source": "ostatnia wypłata",
-      "yield_pct": 5.63,
+      "amount_source": "ogłoszona",
+      "yield_pct": 6.0,
       "estimated": false
     },
     {
@@ -37,9 +37,9 @@
       "currency": "USD",
       "ex_date": "2026-11-30",
       "pay_date": "2026-12-15",
-      "amount": 0.272,
-      "amount_source": "ostatnia wypłata",
-      "yield_pct": 4.97,
+      "amount": 0.274,
+      "amount_source": "ogłoszona",
+      "yield_pct": 5.4,
       "estimated": false
     },
     {
@@ -50,8 +50,8 @@
       "ex_date": "2026-12-02",
       "pay_date": "2026-12-23",
       "amount": 0.25,
-      "amount_source": "ostatnia wypłata",
-      "yield_pct": 0.35,
+      "amount_source": "ogłoszona",
+      "yield_pct": 0.58,
       "estimated": false
     },
     {
@@ -63,7 +63,7 @@
       "pay_date": "2026-12-30",
       "amount": 0.24,
       "amount_source": "ostatnia wypłata",
-      "yield_pct": 24.68,
+      "yield_pct": 25.04,
       "estimated": false
     },
     {
@@ -87,7 +87,7 @@
       "pay_date": "2026-12-31",
       "amount": 0.19,
       "amount_source": "ostatnia wypłata",
-      "yield_pct": 5.28,
+      "yield_pct": 5.27,
       "estimated": false
     },
     {
@@ -99,7 +99,7 @@
       "pay_date": null,
       "amount": 8.6,
       "amount_source": "ostatnia wypłata",
-      "yield_pct": 7.34,
+      "yield_pct": 7.04,
       "estimated": true
     },
     {
@@ -111,7 +111,7 @@
       "pay_date": null,
       "amount": 0.62,
       "amount_source": "ostatnia wypłata",
-      "yield_pct": 5.86,
+      "yield_pct": 5.99,
       "estimated": true
     }
   ],
