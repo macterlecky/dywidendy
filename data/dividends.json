@@ -1,23 +1,11 @@
 {
   "meta": {
-    "generated_at": "2026-12-07T16:49:08Z",
+    "generated_at": "2026-12-14T22:14:47Z",
     "source": "Yahoo Finance (yfinance)",
     "horizon_days": 180,
     "checked": 20
   },
   "items": [
-    {
-      "ticker": "AGNC",
-      "name": "AGNC Investment",
-      "market": "USA",
-      "currency": "USD",
-      "ex_date": "2026-11-30",
-      "pay_date": "2026-12-09",
-      "amount": 0.12,
-      "amount_source": "ogłoszona",
-      "yield_pct": 18.71,
-      "estimated": false
-    },
     {
       "ticker": "EPR",
       "name": "EPR Properties",
@@ -27,19 +15,7 @@
       "pay_date": "2026-12-15",
       "amount": 0.31,
       "amount_source": "ogłoszona",
-      "yield_pct": 6.0,
-      "estimated": false
-    },
-    {
-      "ticker": "O",
-      "name": "Realty Income",
-      "market": "USA",
-      "currency": "USD",
-      "ex_date": "2026-11-30",
-      "pay_date": "2026-12-15",
-      "amount": 0.274,
-      "amount_source": "ogłoszona",
-      "yield_pct": 5.4,
+      "yield_pct": 6.22,
       "estimated": false
     },
     {
@@ -51,7 +27,7 @@
       "pay_date": "2026-12-23",
       "amount": 0.25,
       "amount_source": "ogłoszona",
-      "yield_pct": 0.58,
+      "yield_pct": 0.61,
       "estimated": false
     },
     {
@@ -63,7 +39,7 @@
       "pay_date": "2026-12-30",
       "amount": 0.24,
       "amount_source": "ostatnia wypłata",
-      "yield_pct": 25.04,
+      "yield_pct": 23.55,
       "estimated": false
     },
     {
@@ -87,7 +63,7 @@
       "pay_date": "2026-12-31",
       "amount": 0.19,
       "amount_source": "ostatnia wypłata",
-      "yield_pct": 5.27,
+      "yield_pct": 5.23,
       "estimated": false
     },
     {
@@ -99,8 +75,32 @@
       "pay_date": null,
       "amount": 8.6,
       "amount_source": "ostatnia wypłata",
-      "yield_pct": 7.04,
+      "yield_pct": 6.64,
       "estimated": true
+    },
+    {
+      "ticker": "AGNC",
+      "name": "AGNC Investment",
+      "market": "USA",
+      "currency": "USD",
+      "ex_date": "2026-12-31",
+      "pay_date": "2027-01-12",
+      "amount": 0.12,
+      "amount_source": "ostatnia wypłata",
+      "yield_pct": 17.89,
+      "estimated": false
+    },
+    {
+      "ticker": "O",
+      "name": "Realty Income",
+      "market": "USA",
+      "currency": "USD",
+      "ex_date": "2026-12-31",
+      "pay_date": "2027-01-15",
+      "amount": 0.274,
+      "amount_source": "ostatnia wypłata",
+      "yield_pct": 5.5,
+      "estimated": false
     },
     {
       "ticker": "NNN",
@@ -111,7 +111,19 @@
       "pay_date": null,
       "amount": 0.62,
       "amount_source": "ostatnia wypłata",
-      "yield_pct": 5.99,
+      "yield_pct": 5.98,
+      "estimated": true
+    },
+    {
+      "ticker": "XTB",
+      "name": "XTB",
+      "market": "GPW",
+      "currency": "PLN",
+      "ex_date": "2027-06-12",
+      "pay_date": null,
+      "amount": 4.07,
+      "amount_source": "ostatnia wypłata",
+      "yield_pct": 3.4,
       "estimated": true
     }
   ],
@@ -120,11 +132,6 @@
       "ticker": "BLO",
       "name": "Bloober Team",
       "reason": "brak wypłat dywidendy"
-    },
-    {
-      "ticker": "XTB",
-      "name": "XTB",
-      "reason": "termin nieogłoszony, następna wypłata ok. 2027-06-12"
     },
     {
       "ticker": "PKN",
