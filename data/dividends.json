@@ -1,23 +1,11 @@
 {
   "meta": {
-    "generated_at": "2026-12-21T12:50:27Z",
+    "generated_at": "2026-12-28T14:02:05Z",
     "source": "Yahoo Finance (yfinance)",
     "horizon_days": 180,
     "checked": 20
   },
   "items": [
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA",
-      "market": "USA",
-      "currency": "USD",
-      "ex_date": "2026-12-02",
-      "pay_date": "2026-12-23",
-      "amount": 0.25,
-      "amount_source": "ogłoszona",
-      "yield_pct": 0.54,
-      "estimated": false
-    },
     {
       "ticker": "ARR",
       "name": "ARMOUR Residential REIT",
@@ -27,19 +15,7 @@
       "pay_date": "2026-12-30",
       "amount": 0.24,
       "amount_source": "ogłoszona",
-      "yield_pct": 24.55,
-      "estimated": false
-    },
-    {
-      "ticker": "CDR",
-      "name": "CD Projekt",
-      "market": "GPW",
-      "currency": "PLN",
-      "ex_date": "2026-12-21",
-      "pay_date": null,
-      "amount": 1.2,
-      "amount_source": "ogłoszona",
-      "yield_pct": 0.39,
+      "yield_pct": 24.26,
       "estimated": false
     },
     {
@@ -50,8 +26,8 @@
       "ex_date": "2026-12-23",
       "pay_date": "2026-12-31",
       "amount": 0.19,
-      "amount_source": "ostatnia wypłata",
-      "yield_pct": 5.28,
+      "amount_source": "ogłoszona",
+      "yield_pct": 5.05,
       "estimated": false
     },
     {
@@ -63,7 +39,7 @@
       "pay_date": null,
       "amount": 8.6,
       "amount_source": "ostatnia wypłata",
-      "yield_pct": 6.87,
+      "yield_pct": 6.78,
       "estimated": true
     },
     {
@@ -75,7 +51,7 @@
       "pay_date": "2027-01-12",
       "amount": 0.12,
       "amount_source": "ostatnia wypłata",
-      "yield_pct": 18.14,
+      "yield_pct": 17.48,
       "estimated": false
     },
     {
@@ -87,7 +63,7 @@
       "pay_date": "2027-01-15",
       "amount": 0.31,
       "amount_source": "ostatnia wypłata",
-      "yield_pct": 6.29,
+      "yield_pct": 6.05,
       "estimated": false
     },
     {
@@ -99,7 +75,7 @@
       "pay_date": "2027-01-15",
       "amount": 0.274,
       "amount_source": "ostatnia wypłata",
-      "yield_pct": 5.6,
+      "yield_pct": 5.43,
       "estimated": false
     },
     {
@@ -111,7 +87,19 @@
       "pay_date": null,
       "amount": 0.62,
       "amount_source": "ostatnia wypłata",
-      "yield_pct": 6.1,
+      "yield_pct": 5.86,
+      "estimated": true
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "market": "USA",
+      "currency": "USD",
+      "ex_date": "2027-03-03",
+      "pay_date": null,
+      "amount": 0.25,
+      "amount_source": "ostatnia wypłata",
+      "yield_pct": 0.54,
       "estimated": true
     },
     {
@@ -123,7 +111,7 @@
       "pay_date": null,
       "amount": 4.07,
       "amount_source": "ostatnia wypłata",
-      "yield_pct": 3.55,
+      "yield_pct": 3.42,
       "estimated": true
     },
     {
@@ -135,11 +123,16 @@
       "pay_date": null,
       "amount": 8.0,
       "amount_source": "ostatnia wypłata",
-      "yield_pct": 6.39,
+      "yield_pct": 6.23,
       "estimated": true
     }
   ],
   "without_dividend": [
+    {
+      "ticker": "CDR",
+      "name": "CD Projekt",
+      "reason": "termin nieogłoszony, następna wypłata ok. 2027-12-21"
+    },
     {
       "ticker": "BLO",
       "name": "Bloober Team",
